@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/InsurePro/InsurePro-Backend/analytics-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/InsurePro/InsurePro-Backend/api-gateway-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/InsurePro/InsurePro-Backend/audit-compliance-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/InsurePro/InsurePro-Backend/claims-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/InsurePro/InsurePro-Backend/config-server/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/InsurePro/InsurePro-Backend/customer-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/InsurePro/InsurePro-Backend/document-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/InsurePro/InsurePro-Backend/eureka-server/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/InsurePro/InsurePro-Backend/iam-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/InsurePro/InsurePro-Backend/notification-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/InsurePro/InsurePro-Backend/policy-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/InsurePro/InsurePro-Backend/premium-payment-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/InsurePro/InsurePro-Backend/underwriting-service/src/main/java" charset="UTF-8" />
+  </component>
+</project>
